@@ -1,0 +1,31 @@
+
+body{
+    background-color: aqua;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.myInput{
+    position: relative;
+    width: 100%;
+    color: black;
+    padding: 2px;
+    font-size: 20px;
+    border-radius: 5px;
+    background: transparent;
+}
+#icon{
+    position: relative;
+    left: 209px;
+    bottom: 25px;
+    width: 20px;
+    cursor: pointer;
+}
